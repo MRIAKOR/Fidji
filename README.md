@@ -1,6 +1,6 @@
 # Fidji
 
-A minimal, macOS-inspired notes app for Windows, good app for stylized windiws. Built with Electron and vanilla JavaScript — no frameworks, no cloud, no accounts. Your notes never leave your machine.
+A minimal, macOS-inspired notes app for Windows, good app for stylized windows. Built with Electron and vanilla JavaScript — no frameworks, no cloud, no accounts. Your notes never leave your machine.
 
 ## Features
 
